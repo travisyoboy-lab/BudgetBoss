@@ -87,12 +87,14 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Icons and navigation.** Every page in the sidebar sits on its own small raised key in one of the world's colours, so the menu is easy to scan. The icons are drawn for BudgetBoss: a solid face, a darker side and an ink outline, in the colours of the world you picked.
+**Icons and navigation.** Every page in the sidebar sits on its own solid tile in one of the world's colours, so the menu is easy to scan. The icons are drawn for BudgetBoss: simple, solid shapes with an outline, each in its own colours.
+
+**Clear numbers.** The work areas (Budget, Transactions, Reports, Settings) are crisp and high in contrast; the world's drawings stay in the header and on Today. The money left to give a job sits in one solid bar at the top of Budget. Each category's available amount is a solid coloured label with an icon, and overspent or underfunded amounts also get stripes. Rows can be comfortable or compact (Settings → Appearance → Row height).
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/sidebars-dark.webp">
-    <img src="assets/readme/sidebars-light.webp" width="880" alt="The sidebar in three worlds: each page has a coloured raised tile with its icon">
+    <img src="assets/readme/sidebars-light.webp" width="880" alt="The sidebar in three worlds: each page has a solid coloured tile with its icon">
   </picture>
 </p>
 
