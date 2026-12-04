@@ -41,7 +41,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 ## What you can do
 
-**Budget with envelopes.** Plan an amount for each category, see Planned, Spent and Available for the month, move money between categories, and set targets. A category you cannot plan, like groceries that change every week, can be made flexible. Fixed bills such as school fees can be set once with an amount and a start month, and they are planned and recorded each month by themselves.
+**Budget with envelopes.** Plan an amount for each category, see Planned, Spent and Available for the month, move money between categories, and set targets. A category you cannot plan, like groceries that change every week, can be made flexible. Fixed payments such as school fees are set once from the small calendar button on the category: every month, only some months (school from September to June), every week or every day. You pick the day, not an exact date, and the app plans and records them by itself.
 
 **Accounts and transactions.** Checking, savings, cash, credit cards and loans, plus tracking accounts for things like a mortgage. Log a purchase in a few seconds from the Budget screen, split one receipt over several categories, move money between accounts, schedule recurring payments, reconcile with your bank balance and import a CSV file from the bank. You can protect money in an account, for example keep at least 800 in Savings for school fees, either locked or with a warning.
 
@@ -63,7 +63,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Shared bills.** Paid the groceries for the whole flat? Type who pays you back. The category shows what will come back and what you really spent, and when someone pays, you press "Got it".
+**Shared bills.** Paid the groceries for the whole flat? Type who pays you back, in equal parts or with each person's part chosen by you. The category shows what will come back and what you really spent. When someone pays, you press "Got it", also for part of it if they pay back little by little. If you owe each other, the two debts can cancel out, without moving money.
 
 **Goals.** Money goals in the order you want to reach them, and life goals next to them.
 
@@ -84,6 +84,15 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/worlds-dark.webp">
     <img src="assets/readme/worlds-light.webp" width="880" alt="The Today screen in all nine worlds, three for each budget type">
+  </picture>
+</p>
+
+**Icons and navigation.** Every page in the sidebar sits on its own small raised key in one of the world's colours, so the menu is easy to scan. The icons are drawn for BudgetBoss: a solid face, a darker side and an ink outline, in the colours of the world you picked.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/sidebars-dark.webp">
+    <img src="assets/readme/sidebars-light.webp" width="880" alt="The sidebar in three worlds: each page has a coloured raised tile with its icon">
   </picture>
 </p>
 
@@ -149,7 +158,7 @@ The files attached to each release are exactly what the app downloads when it up
 
 ## Updates
 
-BudgetBoss checks for a new version when it starts and every two hours after that. When there is one, a window opens in the middle of the screen with what is new. The download runs in the background; press **Restart and update** when you are ready, or choose to be reminded later. Before an update changes the database, a backup copy is made.
+BudgetBoss checks for a new version as soon as it opens, and every two hours after that. When there is one, a window opens in the middle of the screen with what is new, every time you open the app until it is installed. Press **Update now** (it downloads, then restarts into the new version), or choose **Later**: in 1 hour, 4 hours, tomorrow, 3 days or a week. Before an update changes the database, a backup copy is made.
 
 **Settings → Updates & About** shows your version, has a **Check for updates** button and a connection test. All changes are listed on the [releases page](https://github.com/travisyoboy-lab/BudgetBoss/releases).
 
