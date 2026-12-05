@@ -87,9 +87,11 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Icons and navigation.** Every page in the sidebar sits on its own solid tile in one of the world's colours, so the menu is easy to scan. The icons are drawn for BudgetBoss: simple, solid shapes with an outline, each in its own colours.
+**Icons and navigation.** Every page in the sidebar sits on its own solid tile in one of the world's colours, so the menu is easy to scan. Category icons are small full-colour pictures drawn for BudgetBoss, each on a round tinted chip.
 
-**Clear numbers.** The work areas (Budget, Transactions, Reports, Settings) are crisp and high in contrast; the world's drawings stay in the header and on Today. The money left to give a job sits in one solid bar at the top of Budget. Each category's available amount is a solid coloured label with an icon, and overspent or underfunded amounts also get stripes. Rows can be comfortable or compact (Settings → Appearance → Row height).
+**Drawings.** Each world has its own original scenes at the top of Today and Budget and in empty and success states: a cat asleep on a harbour wall, a fox under a brass telescope, an owl in an engraved frame, a hedgehog watering plants in a glasshouse, a cat by a lamp with a teapot, and more, with money floating around in the world's own style.
+
+**Clear numbers.** The money left to give a job sits in one bright bar across the top of Budget. Every category row has a progress line and one plain sentence (Funded, Fully spent, Spent X of Y, Underfunded, Overspent), and its available amount is a bright label with an icon; overspent and underfunded amounts also get stripes. Click a red amount to open **Cover overspending**: pick the category the money comes from. Today lists what needs you (new transactions to review, money to assign, bills due, top priorities), and each report starts with one plain sentence, like "On average you spend less than you earn". Rows can be comfortable or compact (Settings → Appearance → Row height).
 
 <p align="center">
   <picture>
