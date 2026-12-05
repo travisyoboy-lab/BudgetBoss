@@ -87,11 +87,11 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Icons and navigation.** Every page in the sidebar sits on its own solid tile in one of the world's colours, so the menu is easy to scan. Category icons are small full-colour pictures drawn for BudgetBoss, each on a round tinted chip.
+**Icons and navigation.** A dark blue sidebar with clear icons, a cream page and white rows, the same in every world. Category icons are small full-colour pictures drawn for BudgetBoss on round tinted chips; if you prefer, Settings → Appearance → Category icons switches them to emoji.
 
-**Drawings.** Each world has its own original scenes at the top of Today and Budget and in empty and success states: a cat asleep on a harbour wall, a fox under a brass telescope, an owl in an engraved frame, a hedgehog watering plants in a glasshouse, a cat by a lamp with a teapot, and more, with money floating around in the world's own style.
+**Worlds.** A world changes the accent colour, the sidebar tint, the headline font, the drawings, sounds and the PIN screen; the money colours stay the same everywhere so they always mean the same thing. Each world has its own original drawings on Today and in empty and success states: a cat asleep on a harbour wall, a fox under a brass telescope, an owl in an engraved frame, a hedgehog in a glasshouse and more.
 
-**Clear numbers.** The money left to give a job sits in one bright bar across the top of Budget. Every category row has a progress line and one plain sentence (Funded, Fully spent, Spent X of Y, Underfunded, Overspent), and its available amount is a bright label with an icon; overspent and underfunded amounts also get stripes. Click a red amount to open **Cover overspending**: pick the category the money comes from. Today lists what needs you (new transactions to review, money to assign, bills due, top priorities), and each report starts with one plain sentence, like "On average you spend less than you earn". Rows can be comfortable or compact (Settings → Appearance → Row height).
+**Clear numbers.** The money left to give a job sits in one bright bar across the top of Budget. Every category row has a progress line and one plain sentence (Funded, Fully spent, Spent X of Y, Underfunded, Overspent), and its available amount is a bright label with an icon; overspent and underfunded amounts also get stripes. Click a red amount to open **Cover overspending**: pick the category the money comes from. Imported transactions can be checked one by one on big cards (**Approve**, or press Enter). Today lists what needs you (new transactions to review, money to assign, bills due, top priorities), and each report starts with one plain sentence, like "On average you spend less than you earn". Rows can be comfortable or compact (Settings → Appearance → Row height).
 
 <p align="center">
   <picture>
