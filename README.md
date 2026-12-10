@@ -24,7 +24,7 @@ Windows 10 / 11 · Works offline · Your data stays on your computer</p>
   </a>
 </p>
 
-<p align="center"><a href="https://github.com/travisyoboy-lab/BudgetBoss/releases/latest">Release notes</a> · Windows 64-bit. You need an access code to use the app, see <a href="#getting-a-license">Getting a license</a>.</p>
+<p align="center"><a href="README.sq.md">Shqip</a> · <a href="https://github.com/travisyoboy-lab/BudgetBoss/releases/latest">Release notes</a> · Windows 64-bit. You need an access code to use the app, see <a href="#getting-a-license">Getting a license</a>.</p>
 
 <p align="center">
   <picture>
@@ -41,9 +41,11 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 ## What you can do
 
-**Budget with envelopes.** Plan an amount for each category, see Planned, Spent and Available for the month, move money between categories, and set targets. A category you cannot plan, like groceries that change every week, can be made flexible. Fixed payments such as school fees are set once from the small calendar button on the category: every month, only some months (school from September to June), every week or every day. You pick the day, not an exact date, and the app plans and records them by itself.
+**Budget with envelopes.** Plan an amount for each category, see Planned, Spent and Available for the month, move money between categories, and set targets. A category you cannot plan, like groceries that change every week, can be made flexible. Fixed payments such as school fees are set once from the small calendar button on the category: once, weekly, every 2 weeks, monthly, every few months, yearly, or only a few months. "A few months" shows the months left this year, and a Next year switch adds all of next year, with quick picks (all remaining, next 3, 6 or 12 months) and a summary of the total. You can end them after a number of payments or on a date, and the app plans and records them by itself.
 
-**Accounts and transactions.** Checking, savings, cash, credit cards and loans, plus tracking accounts for things like a mortgage. Log a purchase in a few seconds from the Budget screen, split one receipt over several categories, move money between accounts, schedule recurring payments, reconcile with your bank balance and import a CSV file from the bank. You can protect money in an account, for example keep at least 800 in Savings for school fees, either locked or with a warning.
+**Accounts and transactions.** Checking, savings, cash, credit cards and loans, plus tracking accounts for things like a mortgage. Log a purchase in a few seconds from the Budget screen, split one receipt over several categories, move money between accounts, schedule recurring payments, reconcile with your bank balance and import a CSV file from the bank. **Protect money** (a button on each account and in the Budget inspector) keeps an amount aside, for example 800 in Savings for school fees: nothing may use it, only the payments you pick (fixed payments, subscriptions and categories), or any payment after a question. Protected money is shown with a lock and stripes and is left out of "free to spend". Cash accounts can track coins and notes: say how much is small change, or count by coin and note and fix the balance with one adjustment. Once a week at most, Today may suggest moving extra money to Savings, or covering a payment from an account that has enough.
+
+**Subscriptions.** Add a service from a list of well-known names (names only, you type what you pay) or your own, choose the account that pays, the day (also "last day of the month") and how often. Each one is recorded on its day in its own category, like a scheduled transaction. See what leaves when, what each account pays this month and whether it has enough, monthly, yearly and daily totals, free trials ending, and price changes. Pause, skip once, or cancel (it stays until the paid period ends).
 
 **Paydays.** When the salary arrives, mark it received, or received with a different amount, and the app asks where the money should go. It then shows how much you can spend per day until the next payday.
 
@@ -54,7 +56,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Day Planner and Calendar.** Plan the day in four parts (morning, afternoon, evening, night), set priorities for the week, and see bills and paydays on the calendar next to your own events.
+**Day Planner and Calendar.** Plan the day in four parts or on the Day Canvas, a timeline with a line for now where you drag tasks to move them and drag the edge to change how long they take. **Plan my day** helps in about a minute: pick up to three priorities, put things in the morning, afternoon or evening, mark how much energy each needs, and accept suggested times. There is a focus timer (25/5, 50/10 or your own), habits with gentle streaks, an evening review with one line and a mood, and a printable day. Press **Ctrl+Space** anywhere to add something in plain words, in English or Albanian, like "gym 18:30 for 1h" or "telefono mamin nesër në mëngjes". Today shows what is on now, next and later, and you can reorder, fold or hide its cards.
 
 <p align="center">
   <picture>
@@ -76,20 +78,29 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**More than one budget.** Personal, Household (Shared) and Business budgets live side by side and never mix.
+**More than one budget.** Personal, Household (Shared) and Business budgets live side by side and never mix. Click the budget name at the top of the sidebar to see them all as cards with the money left to give a job and what was spent today; Ctrl+1 to Ctrl+9 opens them directly.
 
-**Nine worlds.** Each budget type has three looks, each with its own colours, textures, drawings and icons. Personal: Adriatic Ledger, Riso Zine, Observatory. Business: Executive, Depot, Banknote. Household: Home, Greenhouse, Supper. Each world also has its own sounds and music, which are off until you turn them on.
+**Worlds.** Each budget type has its own looks, each with its own colours, drawings, sounds and music (off until you turn them on). Personal: Daybook and Observatory. Business: Executive, Depot and Skyline. Household: Home and Supper. From 1 December to 10 January there are also three festive worlds, Winter Lights, Year-End Gala and Hearth & Tree, with optional falling snow; when the season ends, the budget goes back to its previous world.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/worlds-dark.webp">
-    <img src="assets/readme/worlds-light.webp" width="880" alt="The Today screen in all nine worlds, three for each budget type">
+    <img src="assets/readme/worlds-light.webp" width="880" alt="The Today screen in the seven worlds by budget type, and the three festive worlds">
+  </picture>
+</p>
+
+**Companions.** Each type of budget has a companion: Bufi the owl (Personal), Dhelpra the fox (Business) and Maçi the cat (Household). They greet you, help when a category is overspent, count coins with you and carry the update box. They speak a few calm lines in English or Albanian, never block anything, and can be made quieter or turned off in Settings → Appearance.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/companions-dark.webp">
+    <img src="assets/readme/companions-light.webp" width="880" alt="Bufi the owl, Dhelpra the fox and Maçi the cat">
   </picture>
 </p>
 
 **Icons and navigation.** A dark blue sidebar with clear icons, a cream page and white rows, the same in every world. Category icons are small full-colour pictures drawn for BudgetBoss on round tinted chips; if you prefer, Settings → Appearance → Category icons switches them to emoji.
 
-**Worlds.** Each world has its own bold colours (sidebar, page, buttons, the money-to-assign bar), its own shapes and details, its own 3D drawings, sounds and PIN screen. The layout and the meaning of the money colours stay the same everywhere. Today shows a different 3D scene every day and with the time of day, and special scenes on payday, when everything is assigned or at month end. Prefer neutral colours? Settings → Appearance → Classic look.
+**Worlds.** Each world has its own bold colours (sidebar, page, buttons, the money-to-assign bar), its own shapes and details, its own 3D drawings, sounds and PIN screen. The layout and the meaning of the money colours stay the same everywhere. Today shows a different 3D scene every day and with the time of day, and special scenes on payday, when everything is assigned or at month end. Prefer neutral colours? Settings → Appearance → Classic look. You can also let the taskbar icon take the colours of your world (off by default; the original blue and white logo comes back when you turn it off). Menus, date pickers and switches are the app's own, in every world.
 
 **Clear numbers.** The money left to give a job sits in one bright bar across the top of Budget. Every category row has a progress line and one plain sentence (Funded, Fully spent, Spent X of Y, Underfunded, Overspent), and its available amount is a bright label with an icon; overspent and underfunded amounts also get stripes. Click a red amount to open **Cover overspending**: pick the category the money comes from. Imported transactions can be checked one by one on big cards (**Approve**, or press Enter). Today lists what needs you (new transactions to review, money to assign, bills due, top priorities), and each report starts with one plain sentence, like "On average you spend less than you earn". Rows can be comfortable or compact (Settings → Appearance → Row height).
 
@@ -162,7 +173,7 @@ The files attached to each release are exactly what the app downloads when it up
 
 ## Updates
 
-BudgetBoss checks for a new version as soon as it opens, and every two hours after that. When there is one, a window opens in the middle of the screen with what is new, every time you open the app until it is installed. Press **Update now** (it downloads, then restarts into the new version), or choose **Later**: in 1 hour, 4 hours, tomorrow, 3 days or a week. Before an update changes the database, a backup copy is made.
+BudgetBoss checks for a new version once right after you open and unlock it, and quietly every six hours after that. When there is one, a window opens in the middle of the screen. Press **Update now** (it downloads, then restarts into the new version), or choose **Remind me tomorrow**, **Remind me in a week** or **Skip this version**; your choice is remembered, also after a restart. Quiet checks never open the window. Before an update changes the database, a backup copy is made.
 
 **Settings → Updates & About** shows your version, has a **Check for updates** button and a connection test. All changes are listed on the [releases page](https://github.com/travisyoboy-lab/BudgetBoss/releases).
 
