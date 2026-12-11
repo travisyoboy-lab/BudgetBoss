@@ -80,7 +80,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 **More than one budget.** Personal, Household (Shared) and Business budgets live side by side and never mix. Click the budget name at the top of the sidebar to see them all as cards with the money left to give a job and what was spent today; Ctrl+1 to Ctrl+9 opens them directly.
 
-**Worlds.** Each budget type has its own looks, each with its own colours, drawings, sounds and music (off until you turn them on). Personal: Daybook and Observatory. Business: Executive, Depot and Skyline. Household: Home and Supper. From 1 December to 10 January there are also three festive worlds, Winter Lights, Year-End Gala and Hearth & Tree, with optional falling snow; when the season ends, the budget goes back to its previous world.
+**Worlds.** Each budget type has its own looks, each with its own colours, drawings, sounds and music (off until you turn them on). Personal: Daybook and Observatory. Business: Executive, Warehouse and Skyline. Household: Homestead and Lamplight. From 1 December to 10 January there are also three festive worlds, Winter Lights, Year-End Gala and Hearth & Tree, with optional falling snow; when the season ends, the budget goes back to its previous world.
 
 <p align="center">
   <picture>
@@ -89,18 +89,18 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Companions.** Each type of budget has a companion: Bufi the owl (Personal), Dhelpra the fox (Business) and Maçi the cat (Household). They greet you, help when a category is overspent, count coins with you and carry the update box. They speak a few calm lines in English or Albanian, never block anything, and can be made quieter or turned off in Settings → Appearance.
+**Companions.** Each type of budget has a companion: Ember the little dragon (Personal), Sterling the brass butler (Business) and Biscuit the felted yeti (Household). They are real 3D characters that breathe, look toward your cursor and hop when clicked; they greet you, help when a category is overspent, count coins with you, wear festive outfits in December and guide you through the app in Guide Mode. They speak calm lines in English, Albanian, Italian or German, never block anything, and can be made quieter or turned off in Settings → Appearance.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/companions-dark.webp">
-    <img src="assets/readme/companions-light.webp" width="880" alt="Bufi the owl, Dhelpra the fox and Maçi the cat">
+    <img src="assets/readme/companions-light.webp" width="880" alt="Ember the dragon, Sterling the butler and Biscuit the yeti">
   </picture>
 </p>
 
 **Icons and navigation.** A dark blue sidebar with clear icons, a cream page and white rows, the same in every world. Category icons are small full-colour pictures drawn for BudgetBoss on round tinted chips; if you prefer, Settings → Appearance → Category icons switches them to emoji.
 
-**Worlds.** Each world has its own bold colours (sidebar, page, buttons, the money-to-assign bar), its own shapes and details, its own 3D drawings, sounds and PIN screen. The layout and the meaning of the money colours stay the same everywhere. Today shows a different 3D scene every day and with the time of day, and special scenes on payday, when everything is assigned or at month end. Prefer neutral colours? Settings → Appearance → Classic look. You can also let the taskbar icon take the colours of your world (off by default; the original blue and white logo comes back when you turn it off). Menus, date pickers and switches are the app's own, in every world.
+**Worlds.** Each world has its own bold colours (sidebar, page, buttons, the money-to-assign bar), its own shapes and details, its own 3D scenes rendered with real lighting, sounds and PIN screen. The layout and the meaning of the money colours stay the same everywhere. Today shows a different 3D scene every day and with the time of day, and special scenes on payday, when everything is assigned or at month end. Prefer neutral colours? Settings → Appearance → Classic look. You can also let the taskbar icon take the colours of your world (off by default; the original blue and white logo comes back when you turn it off). Menus, date pickers and switches are the app's own, in every world.
 
 **Clear numbers.** The money left to give a job sits in one bright bar across the top of Budget. Every category row has a progress line and one plain sentence (Funded, Fully spent, Spent X of Y, Underfunded, Overspent), and its available amount is a bright label with an icon; overspent and underfunded amounts also get stripes. Click a red amount to open **Cover overspending**: pick the category the money comes from. Imported transactions can be checked one by one on big cards (**Approve**, or press Enter). Today lists what needs you (new transactions to review, money to assign, bills due, top priorities), and each report starts with one plain sentence, like "On average you spend less than you earn". Rows can be comfortable or compact (Settings → Appearance → Row height).
 

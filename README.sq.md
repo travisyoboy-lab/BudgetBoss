@@ -46,7 +46,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 **Më shumë se një buxhet.** Buxhetet Personale, të Shtëpisë dhe të Biznesit rrinë krah për krah dhe nuk përzihen. Kliko emrin e buxhetit lart në anë për t'i parë si karta; Ctrl+1 deri Ctrl+9 i hap drejtpërdrejt.
 
-**Botët.** Çdo lloj buxheti ka pamjet e veta, me ngjyra, vizatime, tinguj dhe muzikë (të fikura derisa t'i ndezësh). Personal: Ditari dhe Observatori. Biznes: Ekzekutivi, Depo dhe Qyteti i natës. Shtëpi: Shtëpia dhe Darka. Nga 1 dhjetori deri më 10 janar ka edhe tri botë festive, me borë që bie sipas dëshirës; kur mbaron sezoni, buxheti kthehet te bota e mëparshme.
+**Botët.** Çdo lloj buxheti ka pamjet e veta, me ngjyra, vizatime, tinguj dhe muzikë (të fikura derisa t'i ndezësh). Personal: Daybook dhe Observatory. Biznes: Executive, Warehouse dhe Skyline. Shtëpi: Homestead dhe Lamplight. Nga 1 dhjetori deri më 10 janar ka edhe tri botë festive (Winter Lights, Year-End Gala, Hearth & Tree), me borë që bie sipas dëshirës; kur mbaron sezoni, buxheti kthehet te bota e mëparshme.
 
 <p align="center">
   <picture>
@@ -55,12 +55,12 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
   </picture>
 </p>
 
-**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Bufi (Personal), Dhelpra (Biznes) dhe Maçi (Shtëpi). Të përshëndesin, të ndihmojnë kur një kategori tejkalohet, numërojnë monedhat me ty dhe sjellin kutinë e përditësimit. Flasin pak e qetë, shqip ose anglisht, nuk pengojnë kurrë dhe mund të heshten ose të fiken te Cilësimet → Pamja.
+**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Janë personazhe 3D që marrin frymë, shikojnë drejt kursorit dhe kërcejnë kur i klikon; të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, vishen festive në dhjetor dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/companions-dark.webp">
-    <img src="assets/readme/companions-light.webp" width="880" alt="Bufi, Dhelpra dhe Maçi">
+    <img src="assets/readme/companions-light.webp" width="880" alt="Ember, Sterling dhe Biscuit">
   </picture>
 </p>
 
