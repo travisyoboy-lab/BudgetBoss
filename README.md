@@ -41,6 +41,12 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 ## What you can do
 
+**Numbers that talk.** Every screen leads with one number that matters: Safe to spend today on Today, Ready to Assign on Budget, the next payday on Money In, the monthly total on Subscriptions. Under it is one line in plain English, worked out on your computer, that says what it means and what to do next, for example "Dining Out is 62% used with 40% of the month left". Rings and bars use colour only for meaning: green is healthy, amber means watch, red is a problem.
+
+**Daily Check-in.** Once a day, if you want, your companion walks you through 30 seconds: approve new transactions, glance at Safe to spend, pick one priority. A gentle streak grows (a missed day costs nothing), and real habits unlock small extras you can see in Collection.
+
+**From the tray.** Click the tray icon for a small panel with Safe to spend, Ready to Assign, the next payday and a quick expense field. An optional always-visible widget, Windows jump list tasks and a quick-add shortcut are in Settings. With Hide amounts on, or while the app is locked, these show no amounts.
+
 **Budget with envelopes.** Plan an amount for each category, see Planned, Spent and Available for the month, move money between categories, and set targets. A category you cannot plan, like groceries that change every week, can be made flexible. Fixed payments such as school fees are set once from the small calendar button on the category: once, weekly, every 2 weeks, monthly, every few months, yearly, or only a few months. "A few months" shows the months left this year, and a Next year switch adds all of next year, with quick picks (all remaining, next 3, 6 or 12 months) and a summary of the total. You can end them after a number of payments or on a date, and the app plans and records them by itself.
 
 **Accounts and transactions.** Checking, savings, cash, credit cards and loans, plus tracking accounts for things like a mortgage. Log a purchase in a few seconds from the Budget screen, split one receipt over several categories, move money between accounts, schedule recurring payments, reconcile with your bank balance and import a CSV file from the bank. **Protect money** (a button on each account and in the Budget inspector) keeps an amount aside, for example 800 in Savings for school fees: nothing may use it, only the payments you pick (fixed payments, subscriptions and categories), or any payment after a question. Protected money is shown with a lock and stripes and is left out of "free to spend". Cash accounts can track coins and notes: say how much is small change, or count by coin and note and fix the balance with one adjustment. Once a week at most, Today may suggest moving extra money to Savings, or covering a payment from an account that has enough.
@@ -89,7 +95,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Companions.** Each type of budget has a companion: Ember the little dragon (Personal), Sterling the brass butler (Business) and Biscuit the felted yeti (Household). They are real 3D characters that breathe, look toward your cursor and hop when clicked; they greet you, help when a category is overspent, count coins with you, wear festive outfits in December and guide you through the app in Guide Mode. They speak calm lines in English, Albanian, Italian or German, never block anything, and can be made quieter or turned off in Settings → Appearance.
+**Companions.** Each type of budget has a companion: Ember the little dragon (Personal), Sterling the brass butler (Business) and Biscuit the felted yeti (Household). They are real 3D characters that breathe, look toward your cursor and hop when clicked; they greet you, help when a category is overspent, count coins with you, wear festive outfits in December and guide you through the app in Guide Mode. Each world also has one signature object (Daybook's notebook, Executive's fountain pen, Homestead's glass jar…) that shows up in loading, empty screens and the three special moments: Payday, Month Wrap and Target Met. They speak calm lines in English, Albanian, Italian or German, never block anything, and can be made quieter or turned off in Settings → Appearance.
 
 <p align="center">
   <picture>

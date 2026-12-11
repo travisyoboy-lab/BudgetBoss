@@ -25,6 +25,12 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 ## Çfarë mund të bësh
 
+**Numra që flasin.** Çdo ekran nis me një numër që ka rëndësi: Safe to spend today te Today, Ready to Assign te Budget, rroga e ardhshme te Money In, totali mujor te Subscriptions. Poshtë tij ka një rresht të thjeshtë, i llogaritur në kompjuterin tënd, që thotë çfarë do të thotë dhe çfarë të bësh. Rrathët dhe shiritat e përdorin ngjyrën vetëm për kuptim: jeshile mirë, portokalli kujdes, e kuqe problem.
+
+**Daily Check-in.** Një herë në ditë, nëse do, shoqëruesi të udhëheq për 30 sekonda: mirato transaksionet e reja, shiko Safe to spend, zgjidh një prioritet. Një seri e butë rritet (një ditë e humbur s'kushton asgjë), dhe zakonet e vërteta hapin gjëra të vogla që i sheh te Collection.
+
+**Nga tray-i.** Kliko ikonën në tray për një panel të vogël me Safe to spend, Ready to Assign, rrogën e ardhshme dhe një fushë të shpejtë shpenzimi. Një widget opsional, detyrat në jump list të Windows dhe një shkurtore shtimi janë te Cilësimet. Me Hide amounts të ndezur, ose kur aplikacioni është i kyçur, nuk shfaqen shuma.
+
 **Buxhet me zarfe.** Planifiko një shumë për çdo kategori, shiko për muajin sa është planifikuar, shpenzuar dhe sa ka mbetur, lëviz para mes kategorive dhe vendos objektiva. Pagesat fikse, si tarifat e shkollës, vendosen një herë: një herë, çdo javë, çdo 2 javë, çdo muaj, çdo disa muaj, çdo vit, ose vetëm disa muaj. "Disa muaj" tregon muajt që kanë mbetur këtë vit, dhe çelësi "Viti tjetër" shton gjithë vitin e ardhshëm, me zgjedhje të shpejta dhe një përmbledhje të totalit. Aplikacioni i planifikon dhe i regjistron vetë.
 
 **Llogari dhe transaksione.** Llogari rrjedhëse, kursimi, para në dorë, karta krediti dhe kredi. Regjistro një blerje në pak sekonda, ndaj një faturë në disa kategori, lëviz para mes llogarive, barazo me gjendjen e bankës dhe importo një skedar CSV. **Mbro paratë** (buton në çdo llogari dhe te inspektori i buxhetit) mban mënjanë një shumë: asgjë nuk mund ta përdorë, vetëm pagesat që zgjedh ti, ose çdo pagesë pasi të pyet. Paratë e mbrojtura shfaqen me një dry dhe vija dhe nuk llogariten si "të lira për t'u shpenzuar". Llogaritë e parave në dorë mund të numërojnë monedhat dhe kartëmonedhat. Të paktën një herë në javë, faqja Sot mund të sugjerojë të lëvizësh tepricën te kursimet.
