@@ -29,7 +29,7 @@ Windows 10 / 11 · Works offline · Your data stays on your computer</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen-budget-dark.webp">
-    <img src="assets/readme/screen-budget-light.webp" width="880" alt="The Budget screen: groups of categories with Planned, Spent and Available columns, and the accounts in the sidebar">
+    <img src="assets/readme/screen-budget-light.webp" width="880" alt="The Budget screen: the money left to give a job with three rings for planned, spent and left, then groups of categories with Planned, Spent and Available columns">
   </picture>
 </p>
 
@@ -40,6 +40,10 @@ Windows 10 / 11 · Works offline · Your data stays on your computer</p>
 BudgetBoss is envelope budgeting on your own computer. When money comes in, you give all of it a job: rent, food, savings, the car. When you spend, you see straight away how much is left in that envelope. It runs on Windows and keeps everything in a local database, so it works without the internet. You can keep a personal budget, a household budget and a small business budget side by side, each one separate.
 
 ## What you can do
+
+**Feel it first.** A new profile starts by planning a real payday, in under two minutes: type what you get paid and when, give the money jobs in five to seven envelopes with real controls, and see what is safe to spend each day until the next payday. It creates your real budget. You can skip it, or explore a clearly labelled demo budget instead.
+
+**A calm menu.** Today, then Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), then Life (Planner, Calendar). Settings, License, Updates, Help and Support open from the card with your budget at the foot of the sidebar; Settings is one place with tabs, and Ctrl+, opens it.
 
 **Numbers that talk.** Every screen leads with one number that matters: Safe to spend today on Today, Ready to Assign on Budget, the next payday on Money In, the monthly total on Subscriptions. Under it is one line in plain English, worked out on your computer, that says what it means and what to do next, for example "Dining Out is 62% used with 40% of the month left". Rings and bars use colour only for meaning: green is healthy, amber means watch, red is a problem.
 
@@ -53,7 +57,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 **Subscriptions.** Add a service from a list of well-known names (names only, you type what you pay) or your own, choose the account that pays, the day (also "last day of the month") and how often. Each one is recorded on its day in its own category, like a scheduled transaction. See what leaves when, what each account pays this month and whether it has enough, monthly, yearly and daily totals, free trials ending, and price changes. Pause, skip once, or cancel (it stays until the paid period ends).
 
-**Paydays.** When the salary arrives, mark it received, or received with a different amount, and the app asks where the money should go. It then shows how much you can spend per day until the next payday.
+**Payday Moment.** When the salary arrives, mark it received (or received with a different amount). The app suggests a plan from your bills, goals and usual spending, you adjust it, the money flows into the envelopes, and you see what is safe to spend each day until the next payday. Save the plan as a Payday Card picture; amounts are hidden unless you choose to show them. Money in keeps your income sources, upcoming paydays and expected versus received on one page.
 
 <p align="center">
   <picture>
@@ -73,9 +77,9 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 **Shared bills.** Paid the groceries for the whole flat? Type who pays you back, in equal parts or with each person's part chosen by you. The category shows what will come back and what you really spent. When someone pays, you press "Got it", also for part of it if they pay back little by little. If you owe each other, the two debts can cancel out, without moving money.
 
-**Goals.** Money goals in the order you want to reach them, and life goals next to them.
+**Goals.** Each savings goal shows a progress ring, when it will land at your current pace and one clear action. Drag them into the order you want them filled on payday.
 
-**Reports.** Spending, Income vs Expense, Net Worth, Age of Money, Category Trends and Debt Payoff, for any date range, with CSV export.
+**Reports.** Spending, Income vs Expense, Net Worth, Age of Money, Category Trends and Debt Payoff, for any date range, with CSV export. Spending can compare with the previous period, split by category group, category, account or payee, and shows a daily spending heatmap and the biggest changes, each chart with one plain sentence above it. The month summary is the This month tab.
 
 <p align="center">
   <picture>
@@ -84,9 +88,9 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**More than one budget.** Personal, Household (Shared) and Business budgets live side by side and never mix. Click the budget name at the top of the sidebar to see them all as cards with the money left to give a job and what was spent today; Ctrl+1 to Ctrl+9 opens them directly.
+**More than one budget.** Personal, Household (Shared) and Business budgets live side by side and never mix. Click the card with your budget at the foot of the sidebar, then Switch budget, to see them all as cards with the money left to give a job and what was spent today; Ctrl+1 to Ctrl+9 opens them directly.
 
-**Worlds.** Each budget type has its own looks, each with its own colours, drawings, sounds and music (off until you turn them on). Personal: Daybook and Observatory. Business: Executive, Warehouse and Skyline. Household: Homestead and Lamplight. From 1 December to 10 January there are also three festive worlds, Winter Lights, Year-End Gala and Hearth & Tree, with optional falling snow; when the season ends, the budget goes back to its previous world.
+**Worlds.** Each budget type has its own looks, each with its own colours, drawings, sounds and music (off until you turn them on). Featured: Daybook and Observatory for Personal budgets, plus the seasonal Winter Lights. More worlds, still selectable under More worlds in Appearance: Executive, Warehouse and Skyline for Business, Homestead and Lamplight for Household. From 1 December to 10 January there are also three festive worlds, Winter Lights, Year-End Gala and Hearth & Tree, with optional falling snow; when the season ends, the budget goes back to its previous world.
 
 <p align="center">
   <picture>
@@ -126,7 +130,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Languages.** The app is in English. You can switch it to Albanian, Italian or German in Settings → Language.
+**Languages.** The app is in English. You can switch it to Albanian, Italian or German in Settings → Appearance.
 
 ## How it works
 

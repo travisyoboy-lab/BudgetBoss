@@ -25,6 +25,10 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 ## Çfarë mund të bësh
 
+**Një menu e qetë.** Today, pastaj Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), pastaj Life (Planner, Calendar). Settings, License, Updates, Help dhe Support hapen nga karta me buxhetin në fund të menysë anësore; Settings është një vend i vetëm me skeda, dhe Ctrl+, e hap.
+
+**Provoje që në fillim.** Një profil i ri fillon duke planifikuar një pagë të vërtetë, në më pak se dy minuta: shkruan sa paguhesh dhe kur, u jep parave punë në pesë deri në shtatë zarfe me kontrolle të vërteta, dhe sheh sa është e sigurt të shpenzosh çdo ditë deri te paga tjetër. Kjo krijon buxhetin tënd të vërtetë. Mund ta kapërcesh, ose të eksplorosh një buxhet demo të shënuar qartë.
+
 **Numra që flasin.** Çdo ekran nis me një numër që ka rëndësi: Safe to spend today te Today, Ready to Assign te Budget, rroga e ardhshme te Money In, totali mujor te Subscriptions. Poshtë tij ka një rresht të thjeshtë, i llogaritur në kompjuterin tënd, që thotë çfarë do të thotë dhe çfarë të bësh. Rrathët dhe shiritat e përdorin ngjyrën vetëm për kuptim: jeshile mirë, portokalli kujdes, e kuqe problem.
 
 **Daily Check-in.** Një herë në ditë, nëse do, shoqëruesi të udhëheq për 30 sekonda: mirato transaksionet e reja, shiko Safe to spend, zgjidh një prioritet. Një seri e butë rritet (një ditë e humbur s'kushton asgjë), dhe zakonet e vërteta hapin gjëra të vogla që i sheh te Collection.
@@ -37,7 +41,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 **Abonimet.** Shto një shërbim nga një listë emrash të njohur (vetëm emra, shuma e shkruan ti) ose një tëndin, zgjidh llogarinë që paguan, ditën (edhe "dita e fundit e muajit") dhe sa shpesh. Shiko çfarë largohet kur, çfarë paguan çdo llogari këtë muaj, totalet për muaj, vit dhe ditë, provat falas që mbarojnë dhe ndryshimet e çmimit. Pauzo, kapërce një herë ose anulo.
 
-**Ditët e rrogës.** Kur vjen rroga, shënoje të marrë dhe aplikacioni të pyet ku të shkojnë paratë. Pastaj tregon sa mund të shpenzosh në ditë deri në rrogën tjetër.
+**Payday Moment.** Kur vjen rroga, shënoje të marrë (ose me shumë tjetër). Aplikacioni sugjeron një plan nga faturat, qëllimet dhe shpenzimet e zakonshme, ti e rregullon, paratë rrjedhin në zarfe dhe sheh sa është e sigurt të shpenzosh çdo ditë deri te paga tjetër. Ruaje planin si foto Payday Card; shumat fshihen nëse nuk zgjedh t’i tregosh. Money in mban në një faqe burimet e të ardhurave, ditët e pagës dhe të pritura kundrejt të marrave.
 
 **Planifikuesi dhe Kalendari.** Planifiko ditën në katër pjesë ose në Kanavacën e ditës, një kronologji me vijën e "tani", ku tërheq detyrat për t'i lëvizur dhe zgjat skajin për kohëzgjatjen. **Planifiko ditën time** të ndihmon për rreth një minutë: deri në tri përparësi, mëngjes/pasdite/mbrëmje, energjia që kërkon secila, dhe orare të sugjeruara. Ka kohëmatës përqendrimi, zakone me seri të buta, rishikim të mbrëmjes dhe ditë që printohet. Shtyp **Ctrl+Space** kudo për të shtuar diçka me fjalë të thjeshta, shqip ose anglisht, si "telefono mamin nesër në mëngjes".
 
@@ -48,11 +52,11 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
   </picture>
 </p>
 
-**Fatura të përbashkëta, qëllime dhe raporte.** Shëno kush të kthen para, qëllime parash dhe qëllime jete, dhe raporte për shpenzimet, të ardhurat, pasurinë neto, moshën e parave dhe shlyerjen e borxheve, me eksport CSV.
+**Fatura të përbashkëta, qëllime dhe raporte.** Shëno kush të kthen para, qëllime parash dhe qëllime jete, dhe raporte për shpenzimet, të ardhurat, pasurinë neto, moshën e parave dhe shlyerjen e borxheve, me eksport CSV. Çdo qëllim kursimi tregon një unazë, kur do arrihet dhe një veprim të qartë. Raporti Spending krahason me periudhën e mëparshme, ndan sipas grupit, kategorisë, llogarisë ose përfituesit, dhe tregon një hartë ditore të shpenzimeve me ndryshimet më të mëdha.
 
 **Më shumë se një buxhet.** Buxhetet Personale, të Shtëpisë dhe të Biznesit rrinë krah për krah dhe nuk përzihen. Kliko emrin e buxhetit lart në anë për t'i parë si karta; Ctrl+1 deri Ctrl+9 i hap drejtpërdrejt.
 
-**Botët.** Çdo lloj buxheti ka pamjet e veta, me ngjyra, vizatime, tinguj dhe muzikë (të fikura derisa t'i ndezësh). Personal: Daybook dhe Observatory. Biznes: Executive, Warehouse dhe Skyline. Shtëpi: Homestead dhe Lamplight. Nga 1 dhjetori deri më 10 janar ka edhe tri botë festive (Winter Lights, Year-End Gala, Hearth & Tree), me borë që bie sipas dëshirës; kur mbaron sezoni, buxheti kthehet te bota e mëparshme.
+**Botët.** Çdo lloj buxheti ka pamjet e veta, me ngjyra, vizatime, tinguj dhe muzikë (të fikura derisa t'i ndezësh). Personal: Daybook dhe Observatory. Biznes: Executive, Warehouse dhe Skyline. Shtëpi: Homestead dhe Lamplight. Nga 1 dhjetori deri më 10 janar ka edhe tri botë festive (Winter Lights, Year-End Gala, Hearth & Tree), me borë që bie sipas dëshirës; kur mbaron sezoni, buxheti kthehet te bota e mëparshme. Botët kryesore janë Daybook, Observatory dhe Winter Lights (sezonale); të tjerat mbeten te More worlds në Appearance.
 
 <p align="center">
   <picture>
@@ -72,7 +76,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 **Privatësia dhe siguria.** Të dhënat ruhen në kompjuterin tënd. Çdo profil mund të ketë PIN dhe ekrani i kyçjes nuk tregon kurrë shuma. Aplikacioni bën një kopje rezervë çdo ditë dhe mban 14 të fundit.
 
-**Gjuhët.** Aplikacioni është në anglisht. Mund ta kalosh në shqip, italisht ose gjermanisht te Cilësimet → Gjuha.
+**Gjuhët.** Aplikacioni është në anglisht. Mund ta kalosh në shqip, italisht ose gjermanisht te Settings → Appearance.
 
 ## Si funksionon
 
