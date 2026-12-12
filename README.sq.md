@@ -25,7 +25,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 ## Çfarë mund të bësh
 
-**Një menu e qetë.** Today, pastaj Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), pastaj Life (Planner, Calendar). Settings, License, Updates, Help dhe Support hapen nga karta me buxhetin në fund të menysë anësore; Settings është një vend i vetëm me skeda, dhe Ctrl+, e hap. Çdo ekran nis me një numër të madh dhe tre a katër zona të mëdha, nën një shirit titulli kompakt; arti i skenës është te Today, ku Safe to spend shfaqet me shkronja të mëdha pranë shoqëruesit.
+**Një menu e qetë.** Today, pastaj Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), pastaj Life (Planner, Calendar). Settings, License, Updates, Help dhe Support hapen nga karta me buxhetin në fund të menysë anësore; Settings është një vend i vetëm me skeda, dhe Ctrl+, e hap. Çdo ekran nis me një numër të madh dhe tre a katër zona të mëdha, nën një shirit titulli kompakt; arti i skenës është te Today, ku Safe to spend është i vetmi bllok me ngjyrë të fortë në ekran. Faqet e Daybook janë si letër e ngrohtë me karta të bardha dhe një buton kryesor të verdhë.
 
 **Provoje që në fillim.** Një profil i ri fillon duke planifikuar një pagë të vërtetë, në më pak se dy minuta: shkruan sa paguhesh dhe kur, u jep parave punë në pesë deri në shtatë zarfe me kontrolle të vërteta, dhe sheh sa është e sigurt të shpenzosh çdo ditë deri te paga tjetër. Kjo krijon buxhetin tënd të vërtetë. Mund ta kapërcesh, ose të eksplorosh një buxhet demo të shënuar qartë.
 
@@ -65,7 +65,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
   </picture>
 </p>
 
-**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Lëvizin me klipe të buta të para-renderuara (marrin frymë, shkelin syrin, përshëndesin, pohojnë, mendojnë, festojnë), ndjekin me sy kursorin dhe fushën ku shkruan, dhe reagojnë kur kalon sipër, klikon, klikon dy herë, i tërheq ose i mban; të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, vishen festive në dhjetor dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
+**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Janë vizatuar si personazhe të rrumbullakët e të qetë dhe animohen live me fizikë të butë (marrin frymë, shkelin syrin, përshëndesin, mendojnë, kërcejnë, festojnë), kthejnë kokën dhe sytë nga kursori, pohojnë kur kalon sipër, numërojnë një monedhë kur shënon një shpenzim dhe kërcejnë kur arrin një qëllim; në një ekran ka gjithmonë vetëm një, dhe te Today yti pluskon mbi një unazë monedhash në një pishinë të vogël, duke lënë valëza kur ndjek kursorin. Të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, vishen festive në dhjetor dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
 
 <p align="center">
   <picture>
