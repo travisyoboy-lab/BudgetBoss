@@ -43,7 +43,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 
 **Feel it first.** A new profile starts by planning a real payday, in under two minutes: type what you get paid and when, give the money jobs in five to seven envelopes with real controls, and see what is safe to spend each day until the next payday. It creates your real budget. You can skip it, or explore a clearly labelled demo budget instead.
 
-**A calm menu.** Today, then Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), then Life (Planner, Calendar). Settings, License, Updates, Help and Support open from the card with your budget at the foot of the sidebar; Settings is one place with tabs, and Ctrl+, opens it.
+**A calm menu.** Today, then Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), then Life (Planner, Calendar). Settings, License, Updates, Help and Support open from the card with your budget at the foot of the sidebar; Settings is one place with tabs, and Ctrl+, opens it. Every screen leads with one large number and three or four big zones, under a compact title bar; the scene art lives on Today, where Safe to spend stands in large type next to your companion.
 
 **Numbers that talk.** Every screen leads with one number that matters: Safe to spend today on Today, Ready to Assign on Budget, the next payday on Money In, the monthly total on Subscriptions. Under it is one line in plain English, worked out on your computer, that says what it means and what to do next, for example "Dining Out is 62% used with 40% of the month left". Rings and bars use colour only for meaning: green is healthy, amber means watch, red is a problem.
 

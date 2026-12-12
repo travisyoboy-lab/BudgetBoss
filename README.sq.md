@@ -25,7 +25,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
 
 ## Çfarë mund të bësh
 
-**Një menu e qetë.** Today, pastaj Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), pastaj Life (Planner, Calendar). Settings, License, Updates, Help dhe Support hapen nga karta me buxhetin në fund të menysë anësore; Settings është një vend i vetëm me skeda, dhe Ctrl+, e hap.
+**Një menu e qetë.** Today, pastaj Money (Budget, Transactions, Money in, Subscriptions, Accounts, Goals, Reports), pastaj Life (Planner, Calendar). Settings, License, Updates, Help dhe Support hapen nga karta me buxhetin në fund të menysë anësore; Settings është një vend i vetëm me skeda, dhe Ctrl+, e hap. Çdo ekran nis me një numër të madh dhe tre a katër zona të mëdha, nën një shirit titulli kompakt; arti i skenës është te Today, ku Safe to spend shfaqet me shkronja të mëdha pranë shoqëruesit.
 
 **Provoje që në fillim.** Një profil i ri fillon duke planifikuar një pagë të vërtetë, në më pak se dy minuta: shkruan sa paguhesh dhe kur, u jep parave punë në pesë deri në shtatë zarfe me kontrolle të vërteta, dhe sheh sa është e sigurt të shpenzosh çdo ditë deri te paga tjetër. Kjo krijon buxhetin tënd të vërtetë. Mund ta kapërcesh, ose të eksplorosh një buxhet demo të shënuar qartë.
 
