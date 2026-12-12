@@ -99,7 +99,7 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
   </picture>
 </p>
 
-**Companions.** Each type of budget has a companion: Ember the little dragon (Personal), Sterling the brass butler (Business) and Biscuit the felted yeti (Household). They are real 3D characters that breathe, look toward your cursor and hop when clicked; they greet you, help when a category is overspent, count coins with you, wear festive outfits in December and guide you through the app in Guide Mode. Each world also has one signature object (Daybook's notebook, Executive's fountain pen, Homestead's glass jar…) that shows up in loading, empty screens and the three special moments: Payday, Month Wrap and Target Met. They speak calm lines in English, Albanian, Italian or German, never block anything, and can be made quieter or turned off in Settings → Appearance.
+**Companions.** Each type of budget has a companion: Ember the little dragon (Personal), Sterling the brass butler (Business) and Biscuit the felted yeti (Household). They move with smooth pre-rendered clips (breathe, blink, wave, nod, think, celebrate), follow your cursor and the field you type in with their eyes, and react when you hover, click, double-click, drag or hold them; they greet you, help when a category is overspent, count coins with you, wear festive outfits in December and guide you through the app in Guide Mode. Each world also has one signature object (Daybook's notebook, Executive's fountain pen, Homestead's glass jar…) that shows up in loading, empty screens and the three special moments: Payday, Month Wrap and Target Met. They speak calm lines in English, Albanian, Italian or German, never block anything, and can be made quieter or turned off in Settings → Appearance.
 
 <p align="center">
   <picture>
@@ -109,6 +109,8 @@ BudgetBoss is envelope budgeting on your own computer. When money comes in, you 
 </p>
 
 **Icons and navigation.** A dark blue sidebar with clear icons, a cream page and white rows, the same in every world. Category icons are small full-colour pictures drawn for BudgetBoss on round tinted chips; if you prefer, Settings → Appearance → Category icons switches them to emoji.
+
+**Living details.** In Daybook the notebook ribbon flutters, in Observatory the armillary sphere turns, in Winter Lights a string light twinkles (where Ember wears an elf hat and a striped scarf), with drifting dust, stars or snow over the scene on Today. Reduce effects makes it all flat and still; at most two clips play at once and they pause when the window is in the background.
 
 **Worlds.** Each world has its own bold colours (sidebar, page, buttons, the money-to-assign bar), its own shapes and details, its own 3D scenes rendered with real lighting, sounds and PIN screen. The layout and the meaning of the money colours stay the same everywhere. Today shows a different 3D scene every day and with the time of day, and special scenes on payday, when everything is assigned or at month end. Prefer neutral colours? Settings → Appearance → Classic look. You can also let the taskbar icon take the colours of your world (off by default; the original blue and white logo comes back when you turn it off). Menus, date pickers and switches are the app's own, in every world.
 

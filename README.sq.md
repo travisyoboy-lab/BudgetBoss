@@ -65,7 +65,7 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
   </picture>
 </p>
 
-**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Janë personazhe 3D që marrin frymë, shikojnë drejt kursorit dhe kërcejnë kur i klikon; të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, vishen festive në dhjetor dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
+**Shoqëruesit.** Çdo lloj buxheti ka një shoqërues: Ember, dragoi i vogël (Personal), Sterling, shërbyesi prej bronzi (Biznes) dhe Biscuit, jeti prej leshi (Shtëpi). Lëvizin me klipe të buta të para-renderuara (marrin frymë, shkelin syrin, përshëndesin, pohojnë, mendojnë, festojnë), ndjekin me sy kursorin dhe fushën ku shkruan, dhe reagojnë kur kalon sipër, klikon, klikon dy herë, i tërheq ose i mban; të përshëndesin, të ndihmojnë kur një kategori kalon buxhetin, vishen festive në dhjetor dhe të udhëheqin nëpër aplikacion në Guide Mode. Mund t'i bësh më të qetë ose t'i fikësh te Cilësimet → Pamja.
 
 <p align="center">
   <picture>
@@ -73,6 +73,8 @@ BudgetBoss është buxhet me zarfe në kompjuterin tënd. Kur vijnë para, u jep
     <img src="assets/readme/companions-light.webp" width="880" alt="Ember, Sterling dhe Biscuit">
   </picture>
 </p>
+
+**Detaje të gjalla.** Te Daybook shiriti i fletores valëvitet, te Observatory sfera armilare rrotullohet, te Winter Lights vezullon një llambë (dhe Ember vesh kapelë elfi e shall me vija), me pluhur, yje ose borë mbi skenën e Today. Reduce effects i bën të gjitha të qeta; luhen të shumtën dy klipe njëherësh dhe ndalen kur dritarja është në sfond.
 
 **Privatësia dhe siguria.** Të dhënat ruhen në kompjuterin tënd. Çdo profil mund të ketë PIN dhe ekrani i kyçjes nuk tregon kurrë shuma. Aplikacioni bën një kopje rezervë çdo ditë dhe mban 14 të fundit.
 
